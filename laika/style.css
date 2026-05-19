@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Lexend", sans-serif;
+    background-color: #f3f3f3;
+}
+
+/* BARRA SUPERIOR */
+
+.barra-superior{
+    background-color: #43235b;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background-color:#623E86;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.navbar-brand img{
+    width: 80px;
+}
+
+.buscador{
+    width: 50%;
+    position: relative;
+}
+
+.buscador input{
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+    padding-left: 20px;
+}
+
+.lupa{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    border: none;
+    background: transparent;
+    font-size: 22px;
+}
+
+.btn-cuenta{
+    color: white;
+    font-size: 20px;
+}
+
+.carrito{
+    color: white;
+    font-size: 24px;
+}
+
+/* MENU */
+
+.menu-categorias{
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu-categorias .nav-link{
+    color: black;
+    font-weight: 600;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+/* CARRUSEL */
+
+.banner{
+    height: 450px;
+    object-fit: cover;
+}
+
+/* TARJETAS */
+
+.tarjeta-perro{
+    background-color: #efe17f;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.tarjeta-gato{
+    background-color: #a8e8f6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.mascota-img{
+    height: 300px;
+    object-fit: contain;
+}
+
+.card-body{
+    padding: 40px;
+}
+
+.card-body h2{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.card-body p{
+    font-size: 22px;
+}
+
+.boton-comprar{
+    background-color: #6f3a97;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.boton-comprar:hover{
+    background-color: #4c2669;
+    color: white;
+}
+
+/* FOOTER */
+
+.footer{
+    background-color: #6f3a97;
+    padding: 60px 0;
+}
+
+.footer h5{
+    margin-bottom: 20px;
+}
+
+.footer p{
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .buscador{
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .banner{
+        height: 220px;
+    }
+
+    .card-body h2{
+        font-size: 35px;
+    }
+
+    .mascota-img{
+        height: 220px;
+    }
+
+}
